@@ -1,0 +1,107 @@
+*{
+    /*default styling margin padding box sizing */
+    margin:0 px; 
+    padding:0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    min-height: 100vh;
+    margin :0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+background: linear-gradient(
+  180deg,
+  #071a26,
+  #0e3a4f,
+  #17607d,
+  #c7d3da
+);
+background-repeat: no-repeat;
+color:white;
+}
+.container
+{
+   border:0.5px solid white; 
+   border-radius:10px; 
+   padding: 28px 32px; 
+   display:flex; 
+   flex-direction: column;
+   background: transparent; 
+   box-shadow: 8px 8px 4px #17607d; 
+   transition: 1s;
+   margin-block: 20px;
+}
+.container h1{
+    font-size: 1.3rem;
+    margin-block: 8px;
+    
+
+}
+.container:hover
+{
+    box-shadow: 15px 8px 20px black;
+    border-radius: 40px 40px 40px 40px;
+    transition: 0.5s;
+
+}
+.passbox
+{
+    background-color: #fff;
+    border:none;
+    outline:none;
+    padding:10px;
+    width: 100%;
+    border-radius: 4px;
+    margin-block:8px ;
+}
+.row
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-block: 8px;
+    padding: 5px 0;
+}
+.row p {
+  flex: 1;
+  text-align: left;
+  font-size: 14+5px;;
+}
+.row input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+/* .row p, .row label{
+    font-size: 14px;
+    flex-basis: 100%;
+}
+.row input{
+    width: 18px;
+    height:18px;
+}
+ input[type="checkbox"]
+{
+    width:100%;
+    margin: 10px 0;
+} */
+.genbtn
+{
+    width:100%;
+    padding: 10px;
+    border:none;
+    outline:none;
+    background-color: #17607d;
+    padding: 12px,24px;
+    color:white;
+    margin-block: 8px;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.genbtn:hover{
+    background-color: blue;
+}
